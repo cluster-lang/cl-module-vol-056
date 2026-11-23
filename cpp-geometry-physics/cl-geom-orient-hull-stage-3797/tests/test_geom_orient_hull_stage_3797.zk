@@ -1,0 +1,12 @@
+// cl-geom-orient-hull-stage-3797: Test Suite
+import "../goh_3797.zk"
+
+fn test_run():
+    res := cross_product_2d_3797(2.0, 3.0, 4.0, 5.0)
+    diff := res - 187.8500
+    if diff < 0.0: diff = 0.0 - diff
+    if diff > 0.01: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-geom-orient-hull-stage-3797!")
